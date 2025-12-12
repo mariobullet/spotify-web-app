@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <section id="login-section">
+            <h1>Spotify Web App</h1>
+            <p>Conectează-te pentru a vedea statisticile tale.</p>
+            <button id="login-btn" class="btn-primary">Login with Spotify</button>
+        </section>
+
+        <main id="dashboard-section" class="hidden">
+
+            <header id="profile-container" class="profile-header">
+            </header>
+
+            <section class="search-container">
+                <input type="text" id="search-input" placeholder="Caută melodii sau artiști...">
+                <div id="search-results" class="results-grid"></div>
+            </section>
+
+            <section class="lists-container">
+
+                <div class="list-section">
+                    <h2>Top Artiști (All Time)</h2>
+                    <ul id="top-artists-list"></ul>
+                </div>
+
+                <div class="list-section">
+                    <h2>Top Melodii (All Time)</h2>
+                    <ul id="top-tracks-list"></ul>
+                </div>
+
+                <div class="list-section">
+                    <h2>Playlist-urile Mele</h2>
+                    <ul id="my-playlists-list"></ul>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script type="module" src="./src/app.js"></script>
+</body>
+
+</html>
